@@ -1,0 +1,20 @@
+{
+ "name": "ABA Parent Guide by On Target ABA",
+ "short_name": "ABA Parent Guide",
+ "start_url": "/",
+ "display": "browser",
+ "background_color": "#FBFAEA",
+ "theme_color": "#08424C",
+ "icons": [
+  {
+   "src": "/assets/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "/assets/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}

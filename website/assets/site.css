@@ -114,3 +114,14 @@ li { margin-bottom: 0.4rem; }
 .foot-links li { margin: 0; }
 .foot-links a { display: inline-flex; align-items: center; min-height: 44px; }
 .fine { margin-top: 1.5rem; font-size: 0.8125rem; color: #C9DCD8; }
+
+.crumbs ol { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; align-items: center; }
+.crumbs li { margin: 0; color: var(--mute); }
+.crumbs li + li::before { content: "/"; margin: 0 0.5rem; color: var(--mute); }
+.crumbs li[aria-current] { display: inline-flex; align-items: center; min-height: 44px; }
+
+.faq h3 { margin-top: 1.25rem; }
+
+.related { margin: 2.5rem 0 0; padding-top: 0.5rem; border-top: 1px solid var(--line); }
+.related h2 { margin-top: 1.5rem; }
+.related .cards { margin-bottom: 0; }
